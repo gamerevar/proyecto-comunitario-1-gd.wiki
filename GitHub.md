@@ -1,0 +1,16 @@
+
+1. Cada vez que comiences a trabajar en un feature nuevo debés _crear un branch_ para ese proposito. El workflow al que apuntamos es el siguiente:
+
+![](https://www.itdo.com/blog/content/images/2019/02/ITDO-githubflow.jpg) 
+
+2. Creá un _pull request junto con el ID del feature_ que estés trabajando. El mismo lo obtenés desde codecks, en la parte superior de cada card:
+
+![](https://i.ibb.co/wgjhxc3/chrome-d-Pw-BB0k4-Mw.png)
+
+3. Si el pull request es hacia el master branch, _tu líder es el único que puede aprobar el cambio_ y **debe ser el reviewer de tu código**. Para cualquier otro branch, podés hacer commit automáticamente o solicitar review de otros usuarios. 
+4. Una vez que los cambios sean aprobados, el leader del grupo mergeará los cambios en el master branch.
+
+### Tips:
+
+* Siempre es conveniente que mantengas actualizado tu copia local del master en lo posible.
+* Hacé commits incrementales a tu branch a medida que trabajás en él. **Siempre** es conveniente que el título traté de dar un pantallazo rápido de lo que se hizo y luego en la descripción de mismo detallar los cambios.
