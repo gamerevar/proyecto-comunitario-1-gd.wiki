@@ -3,7 +3,7 @@
 
 ![](https://www.itdo.com/blog/content/images/2019/02/ITDO-githubflow.jpg) 
 
-2. Creá un _pull request junto con el ID del feature_ que estés trabajando. El mismo lo obtenés desde codecks, en la parte superior de cada card:
+2. Creá un _pull request junto con el ID del feature_ que estés trabajando. El mismo lo obtenés desde codecks, en la parte superior de cada card haciendole click:
 
 ![](https://i.ibb.co/bBP0rJ9/chrome-d-Pw-BB0k4-Mw.png)
 
