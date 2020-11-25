@@ -14,4 +14,4 @@
 
 * Siempre es conveniente que mantengas actualizado tu copia local del master en lo posible.
 * Hacé commits incrementales a tu branch a medida que trabajás en él. **Siempre** es conveniente que el título traté de dar un pantallazo rápido de lo que se hizo y luego en la descripción de mismo detallar los cambios.
-* Es recomendable si no tenés mucha cancha, que utilices una GUI para manejarte con GIT. Podés usar [https://desktop.github.com/](GitHub Desktop) para Windows y Mac o [https://www.robertroos.net/blog/github-desktop-ubuntu/](buscar una alternativa para Linux).
+* Es recomendable si no tenés mucha cancha, que utilices una GUI para manejarte con GIT. Podés usar [GitHub Desktop](https://desktop.github.com/) para Windows y Mac o [buscar una alternativa para Linux](https://www.robertroos.net/blog/github-desktop-ubuntu/).
