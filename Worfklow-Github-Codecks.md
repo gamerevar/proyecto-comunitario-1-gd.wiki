@@ -1,3 +1,8 @@
+Para referenciar una **card** desde GitHub, el formato del mensaje es el siguiente:
+
+`fix: $3rt - se resolvio el bug.`
+`Se creo lo solicitado. related: $3rt..`
+
 ```
 Available commit commands
 General remark
