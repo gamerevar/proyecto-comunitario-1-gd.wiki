@@ -1,4 +1,4 @@
-## El workflow, independientemente del proyecto, es el siguiente:
+`El workflow es igual para cualquiera de los proyectos que estés asignado`
 
 1. Primero debés ir a **Codecks** y encontrar una tarea que esté **sin asignar** _(color gris)_ y solicitar trabajar en ella:
 
