@@ -1,4 +1,4 @@
-El workflow, independientemente del proyecto, es el siguiente:
+## El workflow, independientemente del proyecto, es el siguiente:
 
 1. Primero debés ir a **Codecks** y encontrar una tarea que esté **sin asignar** _(color gris)_ y solicitar trabajar en ella:
 
@@ -37,7 +37,7 @@ El workflow, independientemente del proyecto, es el siguiente:
 ![](https://i.imgur.com/26WIIB6.png)
 
 
-#Eso es todo!
+# Eso es todo!
 
 
 
