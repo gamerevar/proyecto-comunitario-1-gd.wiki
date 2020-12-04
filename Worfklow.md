@@ -20,7 +20,7 @@ El workflow, independientemente del proyecto, es el siguiente:
 
 ![](https://i.imgur.com/p6sBDlx.gif)
 
-6. Luego debés hacer **commit** de los cambios. Escribí un _título breve_ y en la descripción **es de suma importancia que incluyas el link a la tarjeta**:
+6. Luego debés hacer **commit** de los cambios. Escribí un _título breve_ y en la descripción **es de suma importancia** que incluyas el link a la tarjeta:
 
 ![](https://i.imgur.com/Vq76IFY.gif)
 
@@ -36,7 +36,8 @@ El workflow, independientemente del proyecto, es el siguiente:
 
 ![](https://i.imgur.com/26WIIB6.png)
 
-Eso es todo!
+
+#Eso es todo!
 
 
 
