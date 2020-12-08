@@ -1,5 +1,4 @@
-* Estos pasos son iguales, independientemente de que proyecto te encuentres trabajando
-* Si no tenés acceso de escritura al repositorio, podés hacer un fork del mismo y enviar tus PR, respetando el [workflow](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/5.-Worfklow)
+* Estos pasos son iguales, independientemente de que proyecto te encuentres trabajando.
 
 ***
 
