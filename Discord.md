@@ -4,7 +4,6 @@ En _Discord_ se crearán canales de texto **exclusivos** para cada proyecto, res
 
 * __Proyecto Comunitario (Godot)__ (Categoría): ```necesita rol Proyecto Comunitario Godot```
     * __general__: canal para chat general del proyecto. ```necesita rol Proyecto Comunitario Godot```
-    * __ideas__: canal para sugerir ideas. ```necesita rol Proyecto Comunitario Godot```
     * __godot__: canal para chat de programación. ```necesita rol Godot```
     * __arte__: canal para chat de programación. ```necesita rol Arte2D```
     * __audio__: canal para chat de programación. ```necesita rol Música o Sonido```
@@ -20,7 +19,6 @@ Formato de los comandos: ```<comando> <títutlo> <descripción>```
 
 * __Proyecto Comunitario Godot__: `permite interactuar en el canal #general e #ideas`
 
-    - __$godot_idea__: crea una _card_ en el _deck_ __ideas__. Las ideas necesitarán un total de 5 upvotes para ser creadas.
     ### Leads
     * __Lead Godot__:
        - __$godot__: creá una _card_ en el _deck_ __Programación__.
