@@ -1,6 +1,6 @@
-Codecks es la plataforma que usaremos para establecer todas la tareas que las diferentes áreas deberán encarar, así como también como lugar de referencia de los aspectos técnicos del juego.
+Codecks es la plataforma que usaremos para crear las tareas que van surgiendo del desarrollo del juego y donde los usuarios podrán asignárselas para trabajar en ellas.
 
-El proyecto será manejado por los __project manager__ quienes serán los únicos autorizados a hacer cambios directos sobre los _decks_ y _cards_. Te sugerimos que leas rápidamente el [manual oficial](https://manual.codecks.io/) para familiarizarte con la herramienta, su utilización y el flow en general.
+La plataforma será mantenida por los __project manager__ quienes serán los únicos autorizados a hacer cambios directos sobre los _decks_ y _cards_. Te sugerimos que leas rápidamente el [manual oficial](https://manual.codecks.io/) para familiarizarte con la herramienta, su utilización y el flow en general.
 
 Link al deck de Godot: <https://open.codecks.io/proyecto-comunitario-1-godot>
 
