@@ -7,10 +7,11 @@
 5. [Workflows](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Workflows)
 6. [Guías](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Guias)
 
-# Programación
+# Generalidades
 
-1. Sistema de archivos
-2. Estructura de las escenas
+1. [Sistema de archivos](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Sistema-de-archivos)
+
+# Programación
 
 # Arte
 
