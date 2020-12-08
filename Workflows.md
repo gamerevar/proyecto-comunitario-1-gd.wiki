@@ -24,7 +24,7 @@
 
 ![](https://i.imgur.com/Vq76IFY.gif)
 
-7. Primero de todos debes **publicar tu branch** con los cambios en el repositorio original y hacer **click en crear pull request**.
+7. Primero debés **publicar tu branch** con los cambios en el repositorio original y hacer **click en crear pull request**.
 
 ![](https://i.imgur.com/I9pcc2C.gif)
 
