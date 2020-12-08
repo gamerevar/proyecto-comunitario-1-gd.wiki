@@ -1,0 +1,6 @@
+1. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/1](Cómo participar)
+2. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/2](Clonar el proyecto)
+3. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/3](Codecks)
+4. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/4](Discord)
+5. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/5](Workflow)
+6. [https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/6](Guías)
