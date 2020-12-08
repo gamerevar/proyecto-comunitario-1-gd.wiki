@@ -17,7 +17,7 @@ Formato de los comandos: ```<comando> <títutlo> <descripción>```
 
 ## Roles y comandos habilitados:
 
-* __Proyecto Comunitario Godot__: `permite interactuar en el canal #general e #ideas`
+* __Proyecto Comunitario Godot__: `permite interactuar en el canal #general`
 
     ### Leads
     * __Lead Godot__:
