@@ -30,25 +30,43 @@ Los _lead_ de cada área podrán aprobar o desaprobar las contribuciones ya sea 
 - Recordá que **no está permitido** hacer un _pull request_ directo a el master branch.
 - Siempre trabajá sobre tu propia branch y a esta asignale un nombre (puede ser la _$card_id_ de Codecks) que esté relacionado con la tarea que estés haciendo.
 
-# Sugiriendo ideas:
+## Contribuyendo con sugerencias, bugs, ideas, features, etc.
 
-Es importante que mantengamos el **orden** y la **coherencia** antes de sugerir o reportar algo. Las _cards_ creadas por la comunidad no pueden ser borradas, excepto por un **project manager**. Por eso sugerimos el siguiente workflow:
-
-1. Revisá que la idea no haya sido sugerida/reportada con anterioridad. Podés revisar el _deck_ específico para cada área o consultar con el resto de tus compañeros de proyecto.
-2. Antes de crear una _card_ es una buena costumbre iniciar una discusión con tu _lead_ o compañeros. No te tientes de tirar ideas como loco ya que es muy probable que las mismas no sean tenidas en cuentas por exceder el scope del proyecto, ser poco descriptivas, no aportar nada interesante, etc...
-
-* Las ideas necesitan un mínimo de **3 👍🏻** para ser agregadas a la lista. Si ves una idea que te gusta, considerá dejarle un :thumbsup.
-* Podes expandir sobre una idea yendo a _Codecks_ y dejando un comentario sobre la misma. Las ideas **claras, consisas y bien explicadas** tienen más chances de ser implementadas.
-* Si creaste una _card_ por equivocación o la misma **necesita un update**, podés ir a _Codecks_ y dejar un mensaje en la misma indicando que la borren o que se le agregue lo que creas necesario.
-
-# Bugs
-
-Si encontrás algún bug, podes reportalo utilizando la función **issues** del repositorio:
+Para cualquier tipo de sugerencia o bug, el canal apropiado para llevarlo a cabo es el **issues**, el cual está ubicado en la parte superior del repositorio:
 
 ![](https://i.ibb.co/MBmnzry/firefox-shf2-SQ7-QJa.png)
 
-Cuando crees un _issue_, asegurate de dar un **detalle preciso** y asignarle la prioridad **correcta**. Considerá los siguientes consejos:
+Desde allí vas a encontrar diferentes templates para cada acción. Por favor, antes de sugerir o reportar cualquier cosa, **verificá** que el issue no exista en los apartados _open_ o _closed_.
+
+A continuación se detallan las más importantes.
+
+### Ideas:
+
+Las ideas representan gamplay nuevo o cambios en el mismo. Aquello que sólo está apuntado al jugador.
+
+Cuando sugieras una idea da una descripción lo más clara y concisa posible. Una vez que esté publicada cualquier usuario podrá votar por ella utilizando las reacciones. Las únicas válidas a tener en cuenta serán 👍🏻 y 👎🏻.
+
+### Features
+
+Los features representan adiciones y/o cambios a la forma de trabajar del juego. Están apuntados al aspecto técnico. 
+Puede ser una nueva escena/clase, un cambio en la paleta del juego, una reorganización del filesystem, etc.
+
+### Bugs
+
+Cuando crees un _issue_, asegurate de dar un **detalle preciso** y asignarle la prioridad **correcta**.
+
+Hay 3 niveles de criticidad para los bugs:
+
+1. **crítico**: el bug es urgente y necesita ser solucionado **cuanto antes**.
+2. **importante**: el bug necesita ser solucionado, pero no necesariamente ya mismo.
+3. **menor**: el bug es sólo una pequeña mejora o algo simple que no tiene la potencialidad de romper nada.
+
+Algunos tips:
 
 - Cuando describas un bug, **escribí los pasos necesarios** para reproducir el bug.
 - Si no podés **reproducir el bug** consistentemente, asignale la prioridad **menor**.
 - No incluyas en la descripción del bug opiniones o qué creés que puede ser el error. Esto puede dar una pista incorrecta a quien esté intentando solucionar el problema. Sólo incluí lo que podés **ver y verificar**.
+
+### Wiki
+
+La wiki la mantenemos entre todos. Es de suma importancia que contribuyamos a detallar los aspectos técnicos del juego, como ser los sistemas, las jerarquías, los objetos, métodos, formas de trabajo, etc.
