@@ -4,11 +4,6 @@
 
 ![](https://i.imgur.com/kJteBmq.gif)
 
-* Las tareas van a tener una prioridad asignada que representará el nivel de dificultad estimado y utilizará los siguientes símbolos:
-
-![](https://i.ibb.co/Jp2NMLk/prioridad.png)
-![](https://i.ibb.co/5n27RVj/prioridad2.png)
-
 2. Un admin te asignará la tarea y podes verlo desde **Codecks**:
 
 ![](https://i.imgur.com/mhCfb1n.gif)
