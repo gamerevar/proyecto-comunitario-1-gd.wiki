@@ -30,43 +30,38 @@ Los _lead_ de cada área podrán aprobar o desaprobar las contribuciones ya sea 
 - Recordá que **no está permitido** hacer un _pull request_ directo a el master branch.
 - Siempre trabajá sobre tu propia branch y a esta asignale un nombre (puede ser la _$card_id_ de Codecks) que esté relacionado con la tarea que estés haciendo.
 
-## Contribuyendo con sugerencias, bugs, ideas, features, etc.
+## Discusiones
 
-Para cualquier tipo de sugerencia o bug, el canal apropiado para llevarlo a cabo es el **issues**, el cual está ubicado en la parte superior del repositorio:
+_GitHub_ provee una herramienta muy similar al formato de un _foro_ llamado **Discussions* donde podés crear temas por categorias y hasta relacinarlos a un _issue_. Se accede desde la barra de navegación superior:
+
+![](https://i.ibb.co/vHWmDr4/firefox-8wq-WKk5-Lwe.png)
+
+Podés abrir una discusión acerca de lo que quieras. Hay diferentes categorías y formatos. Si no encontrás el que precisás, podes **abrir un issue** solicitando un nuevo **feature**.
+
+Considerá esta sección como un lugar para expandir sobre aquello que quieras preguntar, sugerir o comunicar.
+
+## Issues
+
+Los _issues_ se acceden también desde la barra de navegación superior:
 
 ![](https://i.ibb.co/MBmnzry/firefox-shf2-SQ7-QJa.png)
 
-Desde allí vas a encontrar diferentes templates para cada acción. Por favor, antes de sugerir o reportar cualquier cosa, **verificá** que el issue no exista en los apartados _open_ o _closed_.
+Utilizá esta herramienta para reportar bugs, para solicitar nuevos features o para mantener un registro de aquello que necesita ser implementando o cambiado en el proyecto. 
 
-A continuación se detallan las más importantes.
+Cuando crees un nuevo _issue_ se te van a presentar plantilla preestalecidas, asegurate de elegir la correcta.
 
-### Ideas:
-
-Las ideas representan gamplay nuevo o cambios en el mismo. Aquello que sólo está apuntado al jugador.
-
-Cuando sugieras una idea da una descripción lo más clara y concisa posible. Una vez que esté publicada cualquier usuario podrá votar por ella utilizando las reacciones. Las únicas válidas a tener en cuenta serán 👍🏻 y 👎🏻.
-
-### Features
-
-Los features representan adiciones y/o cambios a la forma de trabajar del juego. Están apuntados al aspecto técnico. 
-Puede ser una nueva escena/clase, un cambio en la paleta del juego, una reorganización del filesystem, etc.
+Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) si necesitás explayarte con más detalle acerca de in issue. Estos deben ser concisos para mantener una buena organización del proyecto.
 
 ### Bugs
 
-Cuando crees un _issue_, asegurate de dar un **detalle preciso** y asignarle la prioridad **correcta**.
+Cuando repotes un bug, utilizá la herramienta de **issues*. Mantené la descripción breve y sólo poné lo que pudiste **comprobar y ver**. Evitá dejar **suposiciones u opiniones** si no estás seguro de la causa real. 
 
-Hay 3 niveles de criticidad para los bugs:
+Es importante también que le asignes el _tag_ correcto, dependiendo la criticidad:
 
 1. **crítico**: el bug es urgente y necesita ser solucionado **cuanto antes**.
 2. **importante**: el bug necesita ser solucionado, pero no necesariamente ya mismo.
-3. **menor**: el bug es sólo una pequeña mejora o algo simple que no tiene la potencialidad de romper nada.
-
-Algunos tips:
-
-- Cuando describas un bug, **escribí los pasos necesarios** para reproducir el bug.
-- Si no podés **reproducir el bug** consistentemente, asignale la prioridad **menor**.
-- No incluyas en la descripción del bug opiniones o qué creés que puede ser el error. Esto puede dar una pista incorrecta a quien esté intentando solucionar el problema. Sólo incluí lo que podés **ver y verificar**.
+3. **menor**: el bug es sólo una pequeña mejora o algo simple que no tiene la potencialidad de romper nada. También utilizá este tag si no podes reconstruir el bug **consistentemente**.
 
 ### Wiki
 
-La wiki la mantenemos entre todos. Es de suma importancia que contribuyamos a detallar los aspectos técnicos del juego, como ser los sistemas, las jerarquías, los objetos, métodos, formas de trabajo, etc.
+La wiki la mantenemos entre todos. Es de suma importancia que contribuyamos a detallar los aspectos técnicos del juego, como ser los sistemas, las jerarquías, los objetos, métodos, formas de trabajo, etc. Todos tenemos permiso de escritura sobre la misma, pero como buena costumbre, antes de agregar/modificar algo, primero abrí un **issue** con las modificaciones y asignale el tag correspondiente.
