@@ -3,6 +3,8 @@
 ```
 /assets
    └ audio
+     └ sound
+     └ music
    └ graphics
 /globals
 /resources
