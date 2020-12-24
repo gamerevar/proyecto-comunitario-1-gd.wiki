@@ -10,6 +10,7 @@
 ## Generalidades
 
 1. [Sistema de archivos](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Sistema-de-archivos)
+2. [Leads](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Leads)
 
 ## Programación
 
