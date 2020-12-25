@@ -1,10 +1,6 @@
 # Seleccionando en qué contribuir
 
-Dependiendo de tu skill, podés tomar las tareas que te sientas cómodo. Cada una va a tener asociada una _prioridad_ que reflejará el nivel de dificultad del trabajo requerido:
-
-![](https://i.ibb.co/9bbd8MK/firefox-o-Hw0-S9-IWx-W.png)
-
-A veces es bueno elegir un trabajo por encima de tu nivel, como desafío. Siempre que tengas alguna duda recordá que tenés a disposicion tu _lead_ o el [Discord](https://discord.gg/KrtbfaQ) de la comunidad para ayudarte.
+Tratá de seleccionar las tareas en las que te sientas cómodo y/o seguro. Si lo que se pide es algo en lo que nunca trabajaste, pero igual querés intentarlo, recordá que tenés a disposición el [Discord](https://discord.gg/KrtbfaQ) de la comunidad para sacarte todas las dudas que vayan surgiendo, así como también el [foro](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) en el repositorio,
 
 Antes de comenzar a realizar una tarea, es buena costumbre **discutirla primero** con tu _lead_ o el resto del equipo para ver cúal es la mejor manera de llevarla a cabo e integrarla al proyecto. Tampoco olvides **mantener a tu equipo actualizado** con lo que estás haciendo para evitar contratiempos.
 
