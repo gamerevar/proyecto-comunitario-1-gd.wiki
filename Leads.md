@@ -2,10 +2,20 @@ _(esta sección aún se encuentra en construcción)_
 
 En esta sección se describirán los workflows para los _leads_ en cuánto a cómo ir manejando o resolviendo ciertos temas.
 
-## Game Design:
+## Cómo crear tareas en Codecks
 
-Desde game design van a tener que coordinar con el resto de las áreas y mantenerlas al tanto de todos los cambios que vayan surgiendo en el gameplay o en la dirección de la historia, principalmente con el área de programación.
+Para crear tareas se debe crear un [issue](https://github.com/gamerevar/proyecto-comunitario-1-gd/issues) en la categoría **Codecks** llenando toda la información requerida por la plantilla. Una vez creado el _issue_ el mismo será revisado y aprobado y por último la tarea será creada. 
 
-Su trabajo principal es mantener el Game Design Document (GDD) actualizado con cada cambio que surja el diseño. Cómo no pueden modificarlo directamente, vamos a proponer el siguiente workflow:
+Si es algo urgente o por motivos de celeridad, en el caso de que un admin esté presente, es válido que envíen por DM directamente las tareas a crear y omitir los issues, aunque **no es lo ideal**.
 
-* Para actualizar el GDD: se debe crear un [issue](https://github.com/gamerevar/proyecto-comunitario-1-gd/issues) en la categoría **game design** con el **$id a la tarjeta de Codecks** (si corresponde a una tarea en esa plataforma) con toda la información a añadir. Una vez creado el _issue_ el mismo será revisado y aprobado y pasará a incorporarse al GDD oficialmente.
+## Cómo trabajar las decisiones
+
+**Discord** es cómodo y dinámico para hablar sobre el desarrollo del proyecto, los planes y discutir ideas, pero luego estas quedan sólo en la cabeza de quienes participaron de esa discusión y dejando al resto sin información valiosa. Cada vez que se tome una decisión que va a alterar al juego de forma permanente, es necesario actualizar el **Game Design Document** con ella, ya que es la fuente de consulta y sobre la que se va a basar el trabajo del resto de las áreas.
+
+## Discutir temas que necesitan un seguimiento
+
+La herramienta para estos casos es el [foro](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions). Los hilos creados allí son públicos y son fácilmente ubicables, a diferencia de una conversación de **Discord** con replies y links sueltos.
+
+## Reuniones
+
+Es bueno organizar reuniones de equipo con cierta frecuencia para discutir el estado del proyecto, las tareas del área y despejar cualquier duda que pueda haber. Para este fin pueden utilizar los canales de voz específicos creados para cada proyecto.
