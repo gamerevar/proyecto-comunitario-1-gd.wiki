@@ -4,7 +4,7 @@ En esta sección se describirán los workflows para los _leads_ en cuánto a có
 
 ## Cómo crear tareas en Codecks
 
-Para crear tareas se debe crear un [issue](https://github.com/gamerevar/proyecto-comunitario-1-gd/issues) en la categoría **Codecks** llenando toda la información requerida por la plantilla. Una vez creado el _issue_ el mismo será revisado y aprobado y por último la tarea será creada. 
+Para crear tareas se debe armar un [issue](https://github.com/gamerevar/proyecto-comunitario-1-gd/issues) en la categoría **Codecks** llenando toda la información requerida por la plantilla. Una vez creado el _issue_ el mismo será revisado y aprobado y por último la tarea será creada. 
 
 Si es algo urgente o por motivos de celeridad, en el caso de que un admin esté presente, es válido que envíen por DM directamente las tareas a crear y omitir los issues, aunque **no es lo ideal**.
 
