@@ -2,7 +2,9 @@
 
 Tratá de seleccionar las tareas en las que te sientas cómodo y/o seguro. Si lo que se pide es algo en lo que nunca trabajaste, pero igual querés intentarlo, recordá que tenés a disposición el [Discord](https://discord.gg/KrtbfaQ) de la comunidad para sacarte todas las dudas que vayan surgiendo, así como también el [foro](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) en el repositorio,
 
-Antes de comenzar a realizar una tarea, es buena costumbre **discutirla primero** con tu _lead_ o el resto del equipo para ver cúal es la mejor manera de llevarla a cabo e integrarla al proyecto. Tampoco olvides **mantener a tu equipo actualizado** con lo que estás haciendo para evitar contratiempos. Consultá el **Game Design Document** en el _deck_ de _Codecks_ de tu proyecto ya que este tiene toda la información actualizada acerca de las mecánicas del juego y cómo deben ser implementadas.
+Antes de comenzar a realizar una tarea, es buena costumbre **discutirla primero** con tu _lead_ o el resto del equipo para ver cúal es la mejor manera de llevarla a cabo e integrarla al proyecto. Tampoco olvides **mantener a tu equipo actualizado** con lo que estás haciendo para evitar contratiempos. 
+
+Consultá el **Game Design Document** en el _deck_ de _Codecks_ de tu proyecto ya que este tiene toda la información actualizada acerca de las mecánicas del juego y cómo deben ser implementadas.
 
 # Qué podes y qúe no
 
