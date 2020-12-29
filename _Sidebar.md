@@ -14,6 +14,7 @@
 
 ## Programación
 
+1. [Guías y estilo de código](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Convenciones)
 ## Arte
 
 ## Audio
