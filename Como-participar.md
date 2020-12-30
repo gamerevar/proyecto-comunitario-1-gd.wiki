@@ -1,4 +1,4 @@
-Los requerimientos mínimos para participar son:
+Los requerimientos mínimos para participar son:a
 
 1. Tener un usuario en el [**Discord**](https://discord.gg/KrtbfaQ) de GameRev.
 2. Tener una cuenta en [**GitHub**](https://github.com) asociada a tu **email**.
