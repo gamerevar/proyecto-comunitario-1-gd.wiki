@@ -4,7 +4,7 @@ Tratá de seleccionar las tareas en las que te sientas cómodo y/o seguro. Si lo
 
 Antes de comenzar a realizar una tarea, es buena costumbre **discutirla primero** con tu _lead_ o el resto del equipo para ver cúal es la mejor manera de llevarla a cabo e integrarla al proyecto. Tampoco olvides **mantener a tu equipo actualizado** con lo que estás haciendo para evitar contratiempos. 
 
-Consultá el **Game Design Document** en el _deck_ de _Codecks_ de tu proyecto ya que este tiene toda la información actualizada acerca de las mecánicas del juego y cómo deben ser implementadas.
+Consultá el **Game Design Document** en _Codecks_ de tu proyecto ya que este tiene toda la información actualizada acerca de las mecánicas del juego y cómo deben ser implementadas.
 
 # Qué podes y qúe no
 
@@ -44,7 +44,7 @@ Los _issues_ se acceden también desde la barra de navegación superior:
 
 Utilizá esta herramienta para reportar bugs, para solicitar nuevos features o para mantener un registro de aquello que necesita ser implementando o cambiado en el proyecto. 
 
-Cuando crees un nuevo _issue_ se te van a presentar plantilla preestalecidas, asegurate de elegir la correcta.
+Cuando crees un nuevo _issue_ se te van a presentar plantilla preestablecidas, asegurate de elegir la correcta.
 
 Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) si necesitás explayarte con más detalle acerca de in issue. Estos deben ser concisos para mantener una buena organización del proyecto.
 
@@ -52,12 +52,8 @@ Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario
 
 Cuando repotes un bug, utilizá la herramienta de **issues*. Mantené la descripción breve y sólo poné lo que pudiste **comprobar y ver**. Evitá dejar **suposiciones u opiniones** si no estás seguro de la causa real. 
 
-Es importante también que le asignes el _tag_ correcto, dependiendo la criticidad:
-
-1. **crítico**: el bug es urgente y necesita ser solucionado **cuanto antes**.
-2. **importante**: el bug necesita ser solucionado, pero no necesariamente ya mismo.
-3. **menor**: el bug es sólo una pequeña mejora o algo simple que no tiene la potencialidad de romper nada. También utilizá este tag si no podes reconstruir el bug **consistentemente**.
+Es importante también que le asignes el _label_ correcto, dependiendo la criticidad.
 
 ### Wiki
 
-La wiki la mantenemos entre todos. Es de suma importancia que contribuyamos a detallar los aspectos técnicos del juego, como ser los sistemas, las jerarquías, los objetos, métodos, formas de trabajo, etc. Todos tenemos permiso de escritura sobre la misma, pero como buena costumbre, antes de agregar/modificar algo, primero abrí un **issue** con las modificaciones y asignale el tag correspondiente.
+La wiki la mantenemos entre todos. Es de suma importancia que contribuyamos a detallar los aspectos técnicos del juego, como ser los sistemas, las jerarquías, los objetos, métodos, formas de trabajo, etc. Todos tenemos permiso de escritura sobre la misma, pero como buena costumbre, antes de agregar/modificar algo, primero abrí un **issue** con las modificaciones y asignarle el _tag_ correspondiente.
