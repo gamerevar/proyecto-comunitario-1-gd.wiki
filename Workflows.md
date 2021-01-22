@@ -1,20 +1,10 @@
-`El workflow es igual para cualquiera de los proyectos que estés asignado`
-
 1. Buscá una tarea de tu área en **issues**:
 
 # ![](https://i.imgur.com/MuKh7ty.png)
 
-También estarán publicadas en **Codecks** con el **link al issue**:
-
-# ![](https://i.imgur.com/sAO0za2.png)
-
-
-
 2. Asigná la tarea a tu usuario:
 
 ![](https://i.imgur.com/cz4UDJW.gif)
-
-
 
 **3. Ya podes trabajar en la tarea asignada!**
 
