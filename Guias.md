@@ -46,8 +46,6 @@ Utilizá esta herramienta para reportar bugs, para solicitar nuevos features o p
 
 Cuando crees un nuevo _issue_ se te van a presentar plantilla preestablecidas, asegurate de elegir la correcta.
 
-Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) si necesitás explayarte con más detalle acerca de in issue. Estos deben ser concisos para mantener una buena organización del proyecto.
-
 ### Bugs
 
 Cuando repotes un bug, utilizá la herramienta de **issues*. Mantené la descripción breve y sólo poné lo que pudiste **comprobar y ver**. Evitá dejar **suposiciones u opiniones** si no estás seguro de la causa real. 
