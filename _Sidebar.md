@@ -16,4 +16,6 @@
 1. [Guías y estilo de código](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Convenciones)
 ## Arte
 
+1. [Especificaciones](https://github.com/gamerevar/proyecto-comunitario-1-gd/wiki/Especificaciones)
+
 ## Audio
